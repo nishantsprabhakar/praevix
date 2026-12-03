@@ -155,6 +155,15 @@
         "4399"
       ],
       "port": 4399
+    },
+    {
+      "name": "nivexa",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": [
+        "nivexa/server/server.mjs",
+        "--dev"
+      ],
+      "port": 4410
     }
   ]
 }

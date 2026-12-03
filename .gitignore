@@ -28,3 +28,7 @@ node_modules/
 # holodeck is its own git repository with its own remote
 # (github.com/nishantsprabhakar/holodeck) — never embed it here.
 /holodeck/
+
+# nivexa is its own git repository with its own remote
+# (github.com/nishantsprabhakar/nivexa) — never embed it here.
+/nivexa/
