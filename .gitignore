@@ -32,3 +32,7 @@ node_modules/
 # nivexa is its own git repository with its own remote
 # (github.com/nishantsprabhakar/nivexa) — never embed it here.
 /nivexa/
+
+# wrexlyn-objective is its own git repository with its own remote
+# (github.com/nishantsprabhakar/WrexlynObjective) — never embed it here.
+/wrexlyn-objective/
